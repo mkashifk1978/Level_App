@@ -1,0 +1,17 @@
+{
+  "name": "Tank Level Monitor",
+  "short_name": "Tank Monitor",
+  "description": "Live Tank Water Level from ThingSpeak",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#eef5ff",
+  "theme_color": "#0077b6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
